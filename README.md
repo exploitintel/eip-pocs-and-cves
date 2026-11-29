@@ -325,8 +325,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;137995](CVE-2026-137995/) | **FOG Project before 1.6.0.119 Credential Disclosure via status/hostgetkey.php Token Endpoint** | **N/A** |
 | [CVE&#8209;2026&#8209;138031](CVE-2026-138031/) | **Typebot from 2.14.0 before 3.19.0 Cross-Workspace Webhook Disclosure via Unscoped webhookId** | **N/A** |
 | [CVE&#8209;2026&#8209;138121](CVE-2026-138121/) | **Kestra 1.3.24 before 1.3.41 Insufficient Credential Expiration via Basic-Auth Token Cache** | **N/A** |
+| [CVE&#8209;2026&#8209;138034](CVE-2026-138034/) | **bigcommerce-api-mcp before 1.0.1 Missing Authentication via SSE Transport Routes** | **N/A** |
 
-26 of the 292 indexed packages record a bypass or incomplete-fix finding.
+26 of the 293 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
