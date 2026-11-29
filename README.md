@@ -326,7 +326,7 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;138031](CVE-2026-138031/) | **Typebot from 2.14.0 before 3.19.0 Cross-Workspace Webhook Disclosure via Unscoped webhookId** | **N/A** |
 | [CVE&#8209;2026&#8209;138121](CVE-2026-138121/) | **Kestra 1.3.24 before 1.3.41 Insufficient Credential Expiration via Basic-Auth Token Cache** | **N/A** |
 
-26 of the 291 indexed packages record a bypass or incomplete-fix finding.
+26 of the 292 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
