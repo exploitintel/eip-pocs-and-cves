@@ -320,8 +320,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;134034](CVE-2026-134034/) | **HortusFox: Identifier-position SQL Injection in HortusFox AdminController allows persistent passwordless admin access** | **N/A** |
 | [CVE&#8209;2026&#8209;77230](CVE-2026-77230/) | **Camunda 8 Insecure Deserialization via Web Session Storage** | **N/A** |
 | [CVE&#8209;2026&#8209;55372](CVE-2026-55372/) | **NukeViet CMS: Pre-authentication SSRF via X-Forwarded-Host in NukeViet** | **N/A** |
+| [CVE&#8209;2026&#8209;136113](CVE-2026-136113/) | **WordPress Hello Clever Gateway for WooCommerce plugin &lt;= 1.8.4 - SQL Injection vulnerability** | **N/A** |
 
-26 of the 287 indexed packages record a bypass or incomplete-fix finding.
+26 of the 288 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
