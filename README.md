@@ -323,8 +323,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;136113](CVE-2026-136113/) | **WordPress Hello Clever Gateway for WooCommerce plugin &lt;= 1.8.4 - SQL Injection vulnerability** | **N/A** |
 | [CVE&#8209;2026&#8209;138028](CVE-2026-138028/) | **Bagel before 2.5.5 Argument Injection via rsync Pipeline Task Options** | **N/A** |
 | [CVE&#8209;2026&#8209;137995](CVE-2026-137995/) | **FOG Project before 1.6.0.119 Credential Disclosure via status/hostgetkey.php Token Endpoint** | **N/A** |
+| [CVE&#8209;2026&#8209;138031](CVE-2026-138031/) | **Typebot from 2.14.0 before 3.19.0 Cross-Workspace Webhook Disclosure via Unscoped webhookId** | **N/A** |
 
-26 of the 290 indexed packages record a bypass or incomplete-fix finding.
+26 of the 291 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
