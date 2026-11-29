@@ -327,8 +327,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;138121](CVE-2026-138121/) | **Kestra 1.3.24 before 1.3.41 Insufficient Credential Expiration via Basic-Auth Token Cache** | **N/A** |
 | [CVE&#8209;2026&#8209;138034](CVE-2026-138034/) | **bigcommerce-api-mcp before 1.0.1 Missing Authentication via SSE Transport Routes** | **N/A** |
 | [CVE&#8209;2026&#8209;116032](CVE-2026-116032/) | **Apache Perl: Stack buffer overflow in Apache2::Module::loaded()** | **N/A** |
+| [CVE&#8209;2026&#8209;137702](CVE-2026-137702/) | **Exim SMTP Expansion Code Heap Out-of-Bounds Write** | **N/A** |
 
-26 of the 294 indexed packages record a bypass or incomplete-fix finding.
+26 of the 295 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
