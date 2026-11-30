@@ -329,8 +329,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;116032](CVE-2026-116032/) | **Apache Perl: Stack buffer overflow in Apache2::Module::loaded()** | **N/A** |
 | [CVE&#8209;2026&#8209;137702](CVE-2026-137702/) | **Exim SMTP Expansion Code Heap Out-of-Bounds Write** | **N/A** |
 | [CVE&#8209;2026&#8209;137478](CVE-2026-137478/) | **Traefik before 2.11.62 ForwardAuth NTLM Authentication Bypass via Proxy-Authorization** | **N/A** |
+| [CVE&#8209;2026&#8209;137186](CVE-2026-137186/) | **pluggedin-app: OS command injection via MCP server args** | **N/A** |
 
-26 of the 296 indexed packages record a bypass or incomplete-fix finding.
+26 of the 297 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
