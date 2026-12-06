@@ -331,8 +331,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;137478](CVE-2026-137478/) | **Traefik before 2.11.62 ForwardAuth NTLM Authentication Bypass via Proxy-Authorization** | **N/A** |
 | [CVE&#8209;2026&#8209;137186](CVE-2026-137186/) | **pluggedin-app: OS command injection via MCP server args** | **N/A** |
 | [CVE&#8209;2026&#8209;139990](CVE-2026-139990/) | **GLPI 11.0.0 before 11.0.9 Unauthenticated SQL Injection via planning.php** | **N/A** |
+| [CVE&#8209;2026&#8209;145814](CVE-2026-145814/) | **MeterSphere 3.6.4-lts through 3.6.10-lts Authentication Bypass via ApiKeyHandler.getUser** | **N/A** |
 
-26 of the 298 indexed packages record a bypass or incomplete-fix finding.
+26 of the 299 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
