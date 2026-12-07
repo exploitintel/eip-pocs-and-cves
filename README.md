@@ -336,8 +336,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;145810](CVE-2026-145810/) | **NebulaGraph through 3.8.0 Missing Authentication in metad User Management RPCs** | **N/A** |
 | [CVE&#8209;2026&#8209;145803](CVE-2026-145803/) | **ACF Frontend Admin 3.30.2 before 3.30.6 Privilege Escalation via New User Form** | **N/A** |
 | [CVE&#8209;2026&#8209;137567](CVE-2026-137567/) | **llama.cpp b11450 before b12658 Out-of-Bounds Write via RPC copy\_tensor** | **N/A** |
+| [CVE&#8209;2026&#8209;143151](CVE-2026-143151/) | **tcp: fix authentication bypass via unsupported TCP auth options** | **N/A** |
 
-26 of the 303 indexed packages record a bypass or incomplete-fix finding.
+26 of the 304 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
