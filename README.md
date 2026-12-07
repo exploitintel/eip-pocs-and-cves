@@ -334,8 +334,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;145814](CVE-2026-145814/) | **MeterSphere 3.6.4-lts through 3.6.10-lts Authentication Bypass via ApiKeyHandler.getUser** | **N/A** |
 | [CVE&#8209;2026&#8209;145669](CVE-2026-145669/) | **JeecgBoot before 3.9.6 Missing Authorization via Online Form /online/api Endpoints** | **N/A** |
 | [CVE&#8209;2026&#8209;145810](CVE-2026-145810/) | **NebulaGraph through 3.8.0 Missing Authentication in metad User Management RPCs** | **N/A** |
+| [CVE&#8209;2026&#8209;145803](CVE-2026-145803/) | **ACF Frontend Admin 3.30.2 before 3.30.6 Privilege Escalation via New User Form** | **N/A** |
 
-26 of the 301 indexed packages record a bypass or incomplete-fix finding.
+26 of the 302 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
