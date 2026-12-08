@@ -344,8 +344,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;89791](CVE-2026-89791/) | **perf: Fix use-after-free when perf mmap() revival races with the last munmap()** | **N/A** |
 | [CVE&#8209;2026&#8209;14891](CVE-2026-14891/) | **Nomad vulnerable to sandbox escape in Docker task driver** | **N/A** |
 | [CVE&#8209;2026&#8209;115576](CVE-2026-115576/) | **NetBird: Local Privilege Escalation via Unauthenticated IPC Socket** | **N/A** |
+| [CVE&#8209;2026&#8209;119101](CVE-2026-119101/) | **Runc: github.com/opencontainers/runc: runc: criu external mount key delimiter injection via symlink allows host path bind-mount on restore** | **N/A** |
 
-26 of the 311 indexed packages record a bypass or incomplete-fix finding.
+26 of the 312 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
