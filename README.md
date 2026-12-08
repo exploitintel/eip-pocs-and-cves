@@ -343,8 +343,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;136156](CVE-2026-136156/) | **Valkey: Integer truncation in cluster publish message construction causes a heap buffer overflow** | **N/A** |
 | [CVE&#8209;2026&#8209;89791](CVE-2026-89791/) | **perf: Fix use-after-free when perf mmap() revival races with the last munmap()** | **N/A** |
 | [CVE&#8209;2026&#8209;14891](CVE-2026-14891/) | **Nomad vulnerable to sandbox escape in Docker task driver** | **N/A** |
+| [CVE&#8209;2026&#8209;115576](CVE-2026-115576/) | **NetBird: Local Privilege Escalation via Unauthenticated IPC Socket** | **N/A** |
 
-26 of the 310 indexed packages record a bypass or incomplete-fix finding.
+26 of the 311 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
