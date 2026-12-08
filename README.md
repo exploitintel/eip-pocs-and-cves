@@ -339,8 +339,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;143151](CVE-2026-143151/) | **tcp: fix authentication bypass via unsupported TCP auth options** | **N/A** |
 | [CVE&#8209;2026&#8209;130724](CVE-2026-130724/) | **NocoDB before 2026.08.0 SSRF via Integration Remote Fetch Operation** | **N/A** |
 | [CVE&#8209;2026&#8209;66897](CVE-2026-66897/) | **Instance template path traversal allows arbitrary host file write as root** | **N/A** |
+| [CVE&#8209;2026&#8209;53612](CVE-2026-53612/) | **util-linux mount hook\_owner TOCTOU allows local privilege escalation** | **N/A** |
 
-26 of the 306 indexed packages record a bypass or incomplete-fix finding.
+26 of the 307 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
