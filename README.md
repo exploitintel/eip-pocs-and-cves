@@ -350,8 +350,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;141382](CVE-2026-141382/) | **Exim SMTP Heap Out-of-Bounds Write in Expansion Code Running as Root** | **N/A** |
 | [CVE&#8209;2026&#8209;129126](CVE-2026-129126/) | **C-Kermit before 11.1.515 Heap Buffer Overflow via putsrv() Packet Decoding** | **N/A** |
 | [CVE&#8209;2026&#8209;136240](CVE-2026-136240/) | **PDF Invoice for WooCommerce + Drag and Drop Template Builder &lt;= 7.2.0 - Unauthenticated PHP Object Injection to Arbitrary File Deletion via ** | **N/A** |
+| [CVE&#8209;2026&#8209;137553](CVE-2026-137553/) | **Frappe before 15.120.0 and 16.x before 16.33.0 Blind SQL Injection via X-Frappe-Request-Id Header** | **N/A** |
 
-26 of the 317 indexed packages record a bypass or incomplete-fix finding.
+26 of the 318 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
