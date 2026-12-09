@@ -348,8 +348,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;137898](CVE-2026-137898/) | **Pam: linux-pam pam\_econf local privilege escalation via relative "(null)" config directory from empty vendor directory handling** | **N/A** |
 | [CVE&#8209;2026&#8209;98116](CVE-2026-98116/) | **ALSA: pcm: Serialize PCM mmap with buffer reallocation to fix page UAF** | **N/A** |
 | [CVE&#8209;2026&#8209;141382](CVE-2026-141382/) | **Exim SMTP Heap Out-of-Bounds Write in Expansion Code Running as Root** | **N/A** |
+| [CVE&#8209;2026&#8209;129126](CVE-2026-129126/) | **C-Kermit before 11.1.515 Heap Buffer Overflow via putsrv() Packet Decoding** | **N/A** |
 
-26 of the 315 indexed packages record a bypass or incomplete-fix finding.
+26 of the 316 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
