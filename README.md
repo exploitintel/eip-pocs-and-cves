@@ -354,8 +354,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;110761](CVE-2026-110761/) | **ILIAS before 9.24, 10.12, and 11.5 PHP Object Injection via Test Results Import** | **N/A** |
 | [CVE&#8209;2026&#8209;144942](CVE-2026-144942/) | **PDF for Ninja Forms + Drag and Drop Template Builder &lt;= 7.2.0 - Unauthenticated Deserialization of Untrusted Data to Arbitrary File Deletion** | **N/A** |
 | [CVE&#8209;2023&#8209;32233](CVE-2023-32233/) | **Linux Kernel Use After Free** | **N/A** |
+| [CVE&#8209;2026&#8209;30971](CVE-2026-30971/) | **ZoneMinder: Authenticated RCE via command injection in monitor Device Path** | **N/A** |
 
-26 of the 321 indexed packages record a bypass or incomplete-fix finding.
+26 of the 322 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
