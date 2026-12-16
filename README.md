@@ -357,8 +357,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;30971](CVE-2026-30971/) | **ZoneMinder: Authenticated RCE via command injection in monitor Device Path** | **N/A** |
 | [CVE&#8209;2026&#8209;69886](CVE-2026-69886/) | **PocSmith research package** | **N/A** |
 | [CVE&#8209;2026&#8209;145205](CVE-2026-145205/) | **PDF for Contact Form 7 + Drag and Drop Template Builder &lt;= 7.2.0 - Unauthenticated Deserialization of Untrusted Data via Contact Form 7 Fiel** | **N/A** |
+| [CVE&#8209;2026&#8209;137941](CVE-2026-137941/) | **Gimp: gimp: heap out-of-bounds write via unvalidated levels channel property** | **N/A** |
 
-26 of the 324 indexed packages record a bypass or incomplete-fix finding.
+26 of the 325 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
