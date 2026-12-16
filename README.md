@@ -362,8 +362,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;145205](CVE-2026-145205/) | **PDF for Contact Form 7 + Drag and Drop Template Builder &lt;= 7.2.0 - Unauthenticated Deserialization of Untrusted Data via Contact Form 7 Fiel** | **N/A** |
 | [CVE&#8209;2026&#8209;137941](CVE-2026-137941/) | **Gimp: gimp: heap out-of-bounds write via unvalidated levels channel property** | **N/A** |
 | [CVE&#8209;2026&#8209;149414](CVE-2026-149414/) | **n8n before 2.49.2 Expression Sandbox Escape RCE via V8 Isolate** | **N/A** |
+| [CVE&#8209;2026&#8209;150960](CVE-2026-150960/) | **WordPress WP Directory Kit plugin &lt; 1.6.8 - SQL Injection vulnerability** | **N/A** |
 
-26 of the 329 indexed packages record a bypass or incomplete-fix finding.
+26 of the 330 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
