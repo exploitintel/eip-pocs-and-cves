@@ -118,6 +118,7 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;67827](CVE-2026-67827/) | **ZLMediaKit MediaServer — HTTP API (`server/WebApi.cpp`, `server/FFmpegSource.cpp`)**<br>— ZLMediaKit setServerConfig configuration overwrite to remote code execution | **9.8** |
 | [CVE&#8209;2026&#8209;96067](CVE-2026-96067/) | **PocSmith research package** | **9.8** |
 | [CVE&#8209;2026&#8209;96078](CVE-2026-96078/) | **PocSmith research package** | **9.8** |
+| [CVE&#8209;2026&#8209;132566](CVE-2026-132566/) | **PocSmith research package** | **9.8** |
 | [CVE&#8209;2025&#8209;24490](CVE-2025-24490/) | **Mattermost Server (Boards Plugin)**<br>SQL Injection (Blind) | **9.6** |
 | [CVE&#8209;2026&#8209;50540](CVE-2026-50540/) | **Kata Containers**<br>Config Path Annotation Arbitrary File Loading to Host Root Exec | **9.6** |
 | [CVE&#8209;2026&#8209;73843](CVE-2026-73843/) | **OpenChoreo control-plane `cluster-gateway`**<br>OpenChoreo cluster-gateway unauthenticated data-plane management APIs | **9.6** |
@@ -368,7 +369,7 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;154146](CVE-2026-154146/) | **HestiaCP domain.sh add\_web\_config os command injection** | **N/A** |
 | [CVE&#8209;2026&#8209;154389](CVE-2026-154389/) | **nopCommerce 4.70.0 through 5.00.2 Privilege Escalation via Customer Excel Import** | **N/A** |
 
-26 of the 334 indexed packages record a bypass or incomplete-fix finding.
+26 of the 335 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
