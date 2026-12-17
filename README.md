@@ -365,8 +365,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;150960](CVE-2026-150960/) | **WordPress WP Directory Kit plugin &lt; 1.6.8 - SQL Injection vulnerability** | **N/A** |
 | [CVE&#8209;2026&#8209;150559](CVE-2026-150559/) | **WordPress Master Addons for Elementor plugin &lt; 3.2.9 - Arbitrary File Upload vulnerability** | **N/A** |
 | [CVE&#8209;2026&#8209;97881](CVE-2026-97881/) | **Apache TomEE: Path traversal in embedded HTTP server static resource handling** | **N/A** |
+| [CVE&#8209;2026&#8209;154146](CVE-2026-154146/) | **HestiaCP domain.sh add\_web\_config os command injection** | **N/A** |
 
-26 of the 332 indexed packages record a bypass or incomplete-fix finding.
+26 of the 333 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
