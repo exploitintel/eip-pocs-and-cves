@@ -368,8 +368,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;97881](CVE-2026-97881/) | **Apache TomEE: Path traversal in embedded HTTP server static resource handling** | **N/A** |
 | [CVE&#8209;2026&#8209;154146](CVE-2026-154146/) | **HestiaCP domain.sh add\_web\_config os command injection** | **N/A** |
 | [CVE&#8209;2026&#8209;154389](CVE-2026-154389/) | **nopCommerce 4.70.0 through 5.00.2 Privilege Escalation via Customer Excel Import** | **N/A** |
+| [CVE&#8209;2026&#8209;150547](CVE-2026-150547/) | **Apache Traffic Server: mp4 plugin overflows or over-reads a stack buffer when rewriting a long query** | **N/A** |
 
-26 of the 335 indexed packages record a bypass or incomplete-fix finding.
+26 of the 336 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
