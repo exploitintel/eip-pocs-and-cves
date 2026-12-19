@@ -372,8 +372,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;155682](CVE-2026-155682/) | **Nextcloud Server before 33.0.11, 34.0.6, and 35.0.3 Two-Factor Authentication Bypass via NUL Byte** | **N/A** |
 | [CVE&#8209;2026&#8209;145201](CVE-2026-145201/) | **VikAppointments Services Booking Calendar &lt;= 1.2.24 - Unauthenticated Arbitrary File Upload to Remote Code Execution via 'media.dropupload' ** | **N/A** |
 | [CVE&#8209;2026&#8209;155599](CVE-2026-155599/) | **VoidAuth through 1.19.4 TOTP MFA Bypass via Password-Reset Passkey Enrollment** | **N/A** |
+| [CVE&#8209;2026&#8209;144039](CVE-2026-144039/) | **WordPress WPO365 plugin &lt;= 45.5 - Privilege Escalation vulnerability** | **N/A** |
 
-26 of the 339 indexed packages record a bypass or incomplete-fix finding.
+26 of the 340 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
