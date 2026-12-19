@@ -370,8 +370,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;154389](CVE-2026-154389/) | **nopCommerce 4.70.0 through 5.00.2 Privilege Escalation via Customer Excel Import** | **N/A** |
 | [CVE&#8209;2026&#8209;150547](CVE-2026-150547/) | **Apache Traffic Server: mp4 plugin overflows or over-reads a stack buffer when rewriting a long query** | **N/A** |
 | [CVE&#8209;2026&#8209;155682](CVE-2026-155682/) | **Nextcloud Server before 33.0.11, 34.0.6, and 35.0.3 Two-Factor Authentication Bypass via NUL Byte** | **N/A** |
+| [CVE&#8209;2026&#8209;145201](CVE-2026-145201/) | **VikAppointments Services Booking Calendar &lt;= 1.2.24 - Unauthenticated Arbitrary File Upload to Remote Code Execution via 'media.dropupload' ** | **N/A** |
 
-26 of the 337 indexed packages record a bypass or incomplete-fix finding.
+26 of the 338 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
