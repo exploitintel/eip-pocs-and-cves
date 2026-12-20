@@ -374,8 +374,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;155599](CVE-2026-155599/) | **VoidAuth through 1.19.4 TOTP MFA Bypass via Password-Reset Passkey Enrollment** | **N/A** |
 | [CVE&#8209;2026&#8209;144039](CVE-2026-144039/) | **WordPress WPO365 plugin &lt;= 45.5 - Privilege Escalation vulnerability** | **N/A** |
 | [CVE&#8209;2026&#8209;155382](CVE-2026-155382/) | **Tapflow: Unauthenticated path traversal in the relay's static file handler exposes the JWT secret and database** | **N/A** |
+| [CVE&#8209;2026&#8209;156008](CVE-2026-156008/) | **Dolibarr ERP CRM through 24.0.4 Code Injection via Website Page Head-Section Split** | **N/A** |
 
-26 of the 341 indexed packages record a bypass or incomplete-fix finding.
+26 of the 342 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
