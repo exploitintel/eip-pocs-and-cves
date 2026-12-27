@@ -377,8 +377,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;156008](CVE-2026-156008/) | **Dolibarr ERP CRM through 24.0.4 Code Injection via Website Page Head-Section Split** | **N/A** |
 | [CVE&#8209;2026&#8209;156009](CVE-2026-156009/) | **Dolibarr ERP CRM through 24.0.4 Missing Authorization via WebDAV ECM Directory** | **N/A** |
 | [CVE&#8209;2026&#8209;122883](CVE-2026-122883/) | **PocSmith research package** | **N/A** |
+| [CVE&#8209;2026&#8209;57572](CVE-2026-57572/) | **Crawl4AI: Unauthenticated RCE via Chromium launch-argument injection in browser\_config.extra\_args** | **N/A** |
 
-26 of the 344 indexed packages record a bypass or incomplete-fix finding.
+26 of the 345 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
