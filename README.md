@@ -385,8 +385,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;41268](CVE-2026-41268/) | **Flowise: Flowise Parameter Override Bypass Remote Command Execution** | **N/A** |
 | [CVE&#8209;2026&#8209;1470](CVE-2026-1470/) | **Authenticated users can bypass the Expression sandbox mechanism to achieve full remote code execution on n8n’s main node.** | **N/A** |
 | [CVE&#8209;2026&#8209;2652](CVE-2026-2652/) | **Authentication Bypass in mlflow/mlflow** | **N/A** |
+| [CVE&#8209;2026&#8209;23478](CVE-2026-23478/) | **Cal.com has an Authentication Bypass via Unvalidated Email in Custom JWT Callback** | **N/A** |
 
-26 of the 352 indexed packages record a bypass or incomplete-fix finding.
+26 of the 353 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
