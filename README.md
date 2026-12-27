@@ -387,8 +387,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;2652](CVE-2026-2652/) | **Authentication Bypass in mlflow/mlflow** | **N/A** |
 | [CVE&#8209;2026&#8209;23478](CVE-2026-23478/) | **Cal.com has an Authentication Bypass via Unvalidated Email in Custom JWT Callback** | **N/A** |
 | [CVE&#8209;2026&#8209;41070](CVE-2026-41070/) | **openvpn-auth-oauth2 returns FUNC\_SUCCESS on client-deny, allowing unauthenticated VPN access** | **N/A** |
+| [CVE&#8209;2026&#8209;30966](CVE-2026-30966/) | **Parse Server role escalation and CLP bypass via direct \`\_Join\` table write** | **N/A** |
 
-26 of the 354 indexed packages record a bypass or incomplete-fix finding.
+26 of the 355 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
