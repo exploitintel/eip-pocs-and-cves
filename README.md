@@ -383,8 +383,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;125930](CVE-2026-125930/) | **Quay: red hat quay: scoped credentials gain full account rights over /v1 through a signed grant** | **N/A** |
 | [CVE&#8209;2026&#8209;30957](CVE-2026-30957/) | **OneUptime Synthetic Monitor RCE via exposed Playwright browser object** | **N/A** |
 | [CVE&#8209;2026&#8209;41268](CVE-2026-41268/) | **Flowise: Flowise Parameter Override Bypass Remote Command Execution** | **N/A** |
+| [CVE&#8209;2026&#8209;1470](CVE-2026-1470/) | **Authenticated users can bypass the Expression sandbox mechanism to achieve full remote code execution on n8n’s main node.** | **N/A** |
 
-26 of the 350 indexed packages record a bypass or incomplete-fix finding.
+26 of the 351 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
