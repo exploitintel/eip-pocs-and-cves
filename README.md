@@ -380,8 +380,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;57572](CVE-2026-57572/) | **Crawl4AI: Unauthenticated RCE via Chromium launch-argument injection in browser\_config.extra\_args** | **N/A** |
 | [CVE&#8209;2026&#8209;33497](CVE-2026-33497/) | **Langflow: /profile\_pictures/{folder\_name}/{file\_name} endpoint file reading** | **N/A** |
 | [CVE&#8209;2026&#8209;91974](CVE-2026-91974/) | **Xen Orchestra before 0.53.0 Unauthenticated RCE via /api/updater WebSocket** | **N/A** |
+| [CVE&#8209;2026&#8209;125930](CVE-2026-125930/) | **Quay: red hat quay: scoped credentials gain full account rights over /v1 through a signed grant** | **N/A** |
 
-26 of the 347 indexed packages record a bypass or incomplete-fix finding.
+26 of the 348 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
