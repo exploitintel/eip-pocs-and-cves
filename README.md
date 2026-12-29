@@ -392,8 +392,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;161908](CVE-2026-161908/) | **XWiki Platform Notifications Application vulnerable to unauthenticated remote code execution via XWikiUserNotificationsSheet** | **N/A** |
 | [CVE&#8209;2026&#8209;160651](CVE-2026-160651/) | **sshpiper before 1.6.4 Authentication Bypass via kubernetes and yaml Plugin TestPassword** | **N/A** |
 | [CVE&#8209;2026&#8209;152498](CVE-2026-152498/) | **WordPress PublishPress Revisions plugin &lt; 4.4.2 - SQL Injection vulnerability** | **N/A** |
+| [CVE&#8209;2026&#8209;160657](CVE-2026-160657/) | **Papercut SMTP 8.0.0 before 8.1.1 Unauthenticated RCE via Rules API** | **N/A** |
 
-26 of the 359 indexed packages record a bypass or incomplete-fix finding.
+26 of the 360 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
