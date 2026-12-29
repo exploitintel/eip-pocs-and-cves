@@ -389,8 +389,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;41070](CVE-2026-41070/) | **openvpn-auth-oauth2 returns FUNC\_SUCCESS on client-deny, allowing unauthenticated VPN access** | **N/A** |
 | [CVE&#8209;2026&#8209;30966](CVE-2026-30966/) | **Parse Server role escalation and CLP bypass via direct \`\_Join\` table write** | **N/A** |
 | [CVE&#8209;2026&#8209;160662](CVE-2026-160662/) | **Atlantis 0.30.0 before 0.50.0 OS Command Injection via External Team Allowlist** | **N/A** |
+| [CVE&#8209;2026&#8209;161908](CVE-2026-161908/) | **XWiki Platform Notifications Application vulnerable to unauthenticated remote code execution via XWikiUserNotificationsSheet** | **N/A** |
 
-26 of the 356 indexed packages record a bypass or incomplete-fix finding.
+26 of the 357 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
