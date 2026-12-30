@@ -202,6 +202,7 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;24289](CVE-2026-24289/) | **Windows Kernel (ntoskrnl.exe)**<br>IOCP Race Condition Use-After-Free (LPE) | **7.8** |
 | [CVE&#8209;2026&#8209;19624](CVE-2026-19624/) | **NetworkManager-l2tp VPN plugin (`nm-l2tp-service`, root daemon)**<br>— NetworkManager-l2tp vpn.data Newline Injection → Root Code Execution | **7.8** |
 | [CVE&#8209;2026&#8209;122711](CVE-2026-122711/) | **PocSmith research package** | **7.8** |
+| [CVE&#8209;2026&#8209;125494](CVE-2026-125494/) | **PocSmith research package** | **7.8** |
 | [CVE&#8209;2026&#8209;62242](CVE-2026-62242/) | **Spring Boot Admin**<br>Unauthenticated SSRF with Response Exfiltration | **7.7** |
 | [CVE&#8209;2026&#8209;91947](CVE-2026-91947/) | **FreeRDP server core, dynamic virtual channel (DRDYNVC) parser (`server.c`)**<br>— FreeRDP server DRDYNVC use-after-free | **7.7** |
 | [CVE&#8209;2026&#8209;25506](CVE-2026-25506/) | **MUNGE `munged` authentication daemon (`src/libcommon/m_msg.c`)**<br>— MUNGE munged address-length buffer overflow | **7.7** |
@@ -396,7 +397,7 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;160675](CVE-2026-160675/) | **Magic before 24.5.19 Account Takeover via change-password Endpoint** | **N/A** |
 | [CVE&#8209;2026&#8209;63468](CVE-2026-63468/) | **OpenAM: Remote code execution via XACML policy import** | **N/A** |
 
-26 of the 362 indexed packages record a bypass or incomplete-fix finding.
+26 of the 363 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
