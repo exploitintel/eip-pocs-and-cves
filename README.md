@@ -396,8 +396,9 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;160657](CVE-2026-160657/) | **Papercut SMTP 8.0.0 before 8.1.1 Unauthenticated RCE via Rules API** | **N/A** |
 | [CVE&#8209;2026&#8209;160675](CVE-2026-160675/) | **Magic before 24.5.19 Account Takeover via change-password Endpoint** | **N/A** |
 | [CVE&#8209;2026&#8209;63468](CVE-2026-63468/) | **OpenAM: Remote code execution via XACML policy import** | **N/A** |
+| [CVE&#8209;2026&#8209;126502](CVE-2026-126502/) | **Omada Controller Unsafe Reflection Remote Code Execution** | **N/A** |
 
-26 of the 363 indexed packages record a bypass or incomplete-fix finding.
+26 of the 364 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
