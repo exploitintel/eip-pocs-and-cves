@@ -174,6 +174,7 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;70456](CVE-2026-70456/) | **rsync daemon**<br>rsync read_args() Heap Out-of-Bounds Write<br><br>**Bypass / fix review:** v3.5.0 fix reviewed; no bypass or sibling variant found | **8.8** |
 | [CVE&#8209;2026&#8209;70461](CVE-2026-70461/) | **RsyncProject rsync (daemon + network client, `exclude.c`)**<br>rsync < 3.5.0 — Heap Out-of-Bounds Write via files-from Entry | **8.8** |
 | [CVE&#8209;2026&#8209;78424](CVE-2026-78424/) | **SUSE NeuVector — enforcer/agent sniffer ("packet capture") filter**<br>— NeuVector sniffer-filter OS command injection | **8.8** |
+| [CVE&#8209;2026&#8209;122539](CVE-2026-122539/) | **PocSmith research package** | **8.8** |
 | [CVE&#8209;2025&#8209;7734](CVE-2025-7734/) | **GitLab CE/EE**<br>Stored XSS via Code Navigation (Account Takeover) | **8.7** |
 | [CVE&#8209;2026&#8209;10050](CVE-2026-10050/) | **Eclipse Jetty**<br>Digest Auth ISO-8859-1 Password-Collision Auth Bypass | **8.7** |
 | [CVE&#8209;2026&#8209;48489](CVE-2026-48489/) | **symfony/security-http**<br>Symfony security-http: Firewall Bypass via failure_forward Subrequest | **8.7** |
@@ -398,7 +399,7 @@ environment that you own or are explicitly authorized to test.
 | [CVE&#8209;2026&#8209;63468](CVE-2026-63468/) | **OpenAM: Remote code execution via XACML policy import** | **N/A** |
 | [CVE&#8209;2026&#8209;126502](CVE-2026-126502/) | **Omada Controller Unsafe Reflection Remote Code Execution** | **N/A** |
 
-26 of the 364 indexed packages record a bypass or incomplete-fix finding.
+26 of the 365 indexed packages record a bypass or incomplete-fix finding.
 
 ## Typical package layout
 
