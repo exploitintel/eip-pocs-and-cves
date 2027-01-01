@@ -1,17 +1,20 @@
 <p align="center">
-  <a href="https://exploit-intel.com">
-    <img src="https://cdn.jsdelivr.net/gh/exploitintel/eip-pocs-and-cves@main/.github/assets/eip-hero-banner.png" alt="Exploit Intelligence Platform" width="100%">
-  </a>
+  <a href="https://exploit-intel.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/exploitintel/exploitintel@main/.github/assets/eip-hero-banner.png">
+    <img src="https://cdn.jsdelivr.net/gh/exploitintel/exploitintel@bba64b7c4f65c8d1a5c6ee7d8f43c68b23283790/.github/assets/eip-hero-banner-light.svg" alt="Exploit Intelligence Platform" width="100%">
+  </picture></a>
 </p>
 
-<h1 align="center">EIP PoCs and CVEs</h1>
+<h1 align="center">EIP PoCs and CVEs (2026)</h1>
 
-<p align="center"><strong>CVE-focused PoC material, labs, and source-backed research from Exploit Intel workflows.</strong></p>
+<p align="center"><strong>CVE-focused PoC material, labs, and source-backed research published in 2026 from Exploit Intel workflows.</strong></p>
 
 <p align="center">
   <a href="https://exploit-intel.com"><img src="https://img.shields.io/badge/Exploit_Intel-platform-1689d8.svg" alt="Exploit Intelligence Platform"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-16b8c4.svg" alt="MIT License"></a>
 </p>
+
+> **2027 archive:** Research packages published in 2027 live in [`exploitintel/eip-pocs-and-cves-2027`](https://github.com/exploitintel/eip-pocs-and-cves-2027).
 
 This repository publishes packages from [Forge v4](https://github.com/exploitintel/eip-cve-public-v4), CVEForge, and PocSmith.
 
